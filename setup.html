@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Guide - ShellCast</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">></span> ShellCast</a>
+            <div class="nav-links">
+                <a href="features.html">Features</a>
+                <a href="themes.html">Themes</a>
+                <a href="setup.html" class="active">Setup</a>
+                <a href="index.html#download" class="btn btn-nav">Download</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-hero">
+        <div class="hero-bg-grid"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="badge">Getting Started</div>
+                <h1>Setup <span class="gradient-text">in minutes</span></h1>
+                <p class="hero-subtitle">From install to your first remote session in four simple steps.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Pipeline -->
+    <section class="feature-detail">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 48px;">
+                <h2>How It Works</h2>
+                <p>ShellCast connects your phone to remote terminals through a secure, resilient pipeline.</p>
+            </div>
+            <div class="pipeline">
+                <div class="pipeline-step">
+                    <div class="step-number">1</div>
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="5" y="2" width="14" height="20" rx="3"/>
+                            <path d="M12 18h.01"/>
+                        </svg>
+                    </div>
+                    <h4>iPhone / iPad</h4>
+                    <p>Open ShellCast and select a saved connection</p>
+                </div>
+                <div class="pipeline-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14m-7-7l7 7-7 7"/>
+                    </svg>
+                </div>
+                <div class="pipeline-step">
+                    <div class="step-number">2</div>
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h4>Tailscale VPN</h4>
+                    <p>Secure encrypted tunnel to your machine</p>
+                </div>
+                <div class="pipeline-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14m-7-7l7 7-7 7"/>
+                    </svg>
+                </div>
+                <div class="pipeline-step">
+                    <div class="step-number">3</div>
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+                            <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+                            <circle cx="12" cy="20" r="1"/>
+                        </svg>
+                    </div>
+                    <h4>SSH / Mosh</h4>
+                    <p>Network-resilient connection to your server</p>
+                </div>
+                <div class="pipeline-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14m-7-7l7 7-7 7"/>
+                    </svg>
+                </div>
+                <div class="pipeline-step">
+                    <div class="step-number">4</div>
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/>
+                            <path d="M7 8l3 3-3 3"/><path d="M13 14h4"/>
+                        </svg>
+                    </div>
+                    <h4>Tmux Attach</h4>
+                    <p>Full terminal emulator with xterm-256color</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step-by-step Guide -->
+    <section class="feature-detail alt">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 48px;">
+                <h2>Step-by-Step Guide</h2>
+            </div>
+
+            <!-- Step 1 -->
+            <div class="setup-step">
+                <div class="setup-step-header">
+                    <span class="setup-step-number">1</span>
+                    <h3>Install ShellCast</h3>
+                </div>
+                <p>Download ShellCast from TestFlight. It requires iOS 17.0 or later.</p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="setup-step">
+                <div class="setup-step-header">
+                    <span class="setup-step-number">2</span>
+                    <h3>Add a Connection</h3>
+                </div>
+                <p>Tap the <strong>+</strong> button on the Connections tab. Fill in your server details:</p>
+                <div class="setup-step-grid">
+                    <div class="setup-info-card">
+                        <h4>SSH with Password</h4>
+                        <div class="code-block">
+                            <code>
+                                Name: My Server<br>
+                                Host: 192.168.1.100<br>
+                                Port: 22<br>
+                                Username: your-user<br>
+                                Auth: Password
+                            </code>
+                        </div>
+                    </div>
+                    <div class="setup-info-card">
+                        <h4>SSH with Key File</h4>
+                        <div class="code-block">
+                            <code>
+                                Name: My Server<br>
+                                Host: 192.168.1.100<br>
+                                Port: 22<br>
+                                Username: your-user<br>
+                                Auth: Key File (import via Files)
+                            </code>
+                        </div>
+                    </div>
+                    <div class="setup-info-card">
+                        <h4>Tailscale SSH</h4>
+                        <div class="code-block">
+                            <code>
+                                Name: My Server<br>
+                                Host: machine-name<br>
+                                Port: 22<br>
+                                Username: your-user<br>
+                                Auth: Tailscale (no password!)
+                            </code>
+                        </div>
+                    </div>
+                </div>
+                <div style="margin-top: 24px; text-align: center;">
+                    <div class="phone-frame phone-frame-sm" style="display: inline-block;">
+                        <div class="phone-notch"></div>
+                        <img src="images/new-connection.png" alt="New connection form" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="setup-step">
+                <div class="setup-step-header">
+                    <span class="setup-step-number">3</span>
+                    <h3>Choose Your Protocol</h3>
+                </div>
+                <p>Select your connection protocol in the connection editor:</p>
+                <div class="setup-step-grid">
+                    <div class="setup-info-card">
+                        <h4>Auto (Recommended)</h4>
+                        <p>Tries Mosh first for resilience. Falls back to SSH if Mosh isn't installed on the server.</p>
+                    </div>
+                    <div class="setup-info-card">
+                        <h4>SSH</h4>
+                        <p>Standard SSH connection. Works everywhere. Best when you have a stable network.</p>
+                    </div>
+                    <div class="setup-info-card">
+                        <h4>Mosh</h4>
+                        <p>Forces Mosh protocol. Requires <code>mosh-server</code> installed on the remote machine.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="setup-step">
+                <div class="setup-step-header">
+                    <span class="setup-step-number">4</span>
+                    <h3>Connect &amp; Attach to Tmux</h3>
+                </div>
+                <p>Tap the <strong>Connect</strong> button or tap the <strong>></strong> arrow on a saved connection. ShellCast will:</p>
+                <ul class="feature-list" style="margin-top: 12px;">
+                    <li>Establish an SSH or Mosh connection</li>
+                    <li>Detect running tmux sessions automatically</li>
+                    <li>Show a session browser to pick which session to attach</li>
+                    <li>Or create a new tmux session if none exist</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Server Prerequisites -->
+    <section class="feature-detail">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 48px;">
+                <h2>Server Requirements</h2>
+                <p>What you need on the remote machine.</p>
+            </div>
+            <div class="features-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>SSH Server</h3>
+                    <p>An SSH server (OpenSSH) running and accessible. This is the baseline -- usually already running on any Linux/macOS machine.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M7 8l3 3-3 3"/><path d="M13 14h4"/></svg>
+                    </div>
+                    <h3>tmux</h3>
+                    <p>Install tmux for session management. ShellCast works without it, but tmux is where the magic happens.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></svg>
+                    </div>
+                    <h3>mosh-server <span style="color: var(--text-muted); font-weight: 400; font-size: 0.8em;">(optional)</span></h3>
+                    <p>Install <code>mosh-server</code> for network-resilient connections. Not required -- ShellCast falls back to SSH.</p>
+                </div>
+            </div>
+            <div class="code-block" style="max-width: 600px; margin: 32px auto 0;">
+                <code>
+                    <span style="color: var(--text-dim);"># Ubuntu/Debian</span><br>
+                    <span style="color: var(--green);">$</span> sudo apt install tmux mosh<br><br>
+                    <span style="color: var(--text-dim);"># macOS</span><br>
+                    <span style="color: var(--green);">$</span> brew install tmux mosh
+                </code>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips -->
+    <section class="feature-detail alt">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 48px;">
+                <h2>Tips</h2>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <h4>Use Tailscale for easiest setup</h4>
+                    <p>Install Tailscale on both your phone and server. Enable Tailscale SSH on the server, and you won't need passwords or key files at all.</p>
+                </div>
+                <div class="tip-card">
+                    <h4>Start tmux sessions before leaving your desk</h4>
+                    <p>Launch your long-running tasks in a tmux session, then attach from ShellCast later. Your session persists even if you close the SSH connection.</p>
+                </div>
+                <div class="tip-card">
+                    <h4>Use Mosh for unreliable networks</h4>
+                    <p>If you're on cellular or moving between WiFi networks, Mosh keeps your session alive. Set the protocol to "Auto" and it will prefer Mosh when available.</p>
+                </div>
+                <div class="tip-card">
+                    <h4>Voice input for quick commands</h4>
+                    <p>When you just need to type "y" and press enter to grant a permission, use voice input instead of fumbling with the keyboard.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to get started?</h2>
+                <p>Download ShellCast and connect to your first remote session.</p>
+                <div class="hero-actions">
+                    <a href="index.html#download" class="btn btn-primary btn-lg">Download on TestFlight</a>
+                    <a href="features.html" class="btn btn-secondary btn-lg">Explore Features</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="logo"><span class="logo-icon">></span> ShellCast</span>
+                <p>Mobile terminal for remote sessions.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h5>Product</h5>
+                    <a href="features.html">Features</a>
+                    <a href="themes.html">Themes</a>
+                    <a href="setup.html">Setup</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Resources</h5>
+                    <a href="https://github.com/user/shellcast">GitHub</a>
+                    <a href="https://github.com/user/shellcast/issues">Report Issue</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>Built with SwiftUI, SwiftTerm, and Mosh.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - ShellCast</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">></span> ShellCast</a>
+            <div class="nav-links">
+                <a href="features.html" class="active">Features</a>
+                <a href="themes.html">Themes</a>
+                <a href="setup.html">Setup</a>
+                <a href="index.html#download" class="btn btn-nav">Download</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-hero">
+        <div class="hero-bg-grid"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="badge">Features</div>
+                <h1>Built for <span class="gradient-text">terminal power users</span></h1>
+                <p class="hero-subtitle">Every feature designed to make remote terminal management seamless from your phone.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Tmux Integration -->
+    <section class="feature-detail">
+        <div class="container">
+            <div class="feature-detail-grid">
+                <div class="feature-detail-content">
+                    <div class="feature-detail-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2"/>
+                            <path d="M8 21h8"/><path d="M12 17v4"/>
+                            <path d="M7 8l3 3-3 3"/><path d="M13 14h4"/>
+                        </svg>
+                    </div>
+                    <h2>Deep Tmux Integration</h2>
+                    <p class="feature-detail-desc">ShellCast doesn't just connect to a shell -- it understands tmux natively. Browse your sessions, see window counts, and switch between them with a tap.</p>
+                    <ul class="feature-list">
+                        <li>Browse all tmux sessions and windows in a native UI</li>
+                        <li>Create, rename, and delete sessions without typing commands</li>
+                        <li>Switch between sessions and windows with a single tap</li>
+                        <li>See window counts and timestamps at a glance</li>
+                        <li>Auto-attach to your last session on reconnect</li>
+                    </ul>
+                </div>
+                <div class="feature-detail-visual">
+                    <div class="phone-frame phone-frame-sm">
+                        <div class="phone-notch"></div>
+                        <img src="images/home.png" alt="Session history with live tmux preview" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Mosh Protocol -->
+    <section class="feature-detail alt">
+        <div class="container">
+            <div class="feature-detail-grid reverse">
+                <div class="feature-detail-content">
+                    <div class="feature-detail-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+                            <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
+                            <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+                            <circle cx="12" cy="20" r="1"/>
+                        </svg>
+                    </div>
+                    <h2>Mosh Protocol</h2>
+                    <p class="feature-detail-desc">Mobile connections are unreliable. Mosh was designed exactly for this -- it keeps your session alive through network changes, sleep cycles, and spotty connectivity.</p>
+                    <ul class="feature-list">
+                        <li>Seamless WiFi-to-cellular handoffs without dropping sessions</li>
+                        <li>Survives phone sleep/wake cycles and long interruptions</li>
+                        <li>Instant local echo for responsive typing even on high-latency links</li>
+                        <li>UDP-based protocol optimized for mobile networks</li>
+                        <li>Falls back to SSH when Mosh is unavailable on the server</li>
+                    </ul>
+                </div>
+                <div class="feature-detail-visual">
+                    <div class="use-case-terminal" style="max-width: 340px;">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span style="margin-left:auto; font-size:0.7rem; color: var(--green); font-family: var(--font-mono);">MOSH</span>
+                        </div>
+                        <div class="terminal-body">
+                            <code>
+                                <span class="dim">[WiFi disconnected]</span><br>
+                                <span class="dim">[Switched to Cellular]</span><br>
+                                <span class="green">mosh: connection restored</span><br>
+                                <span class="prompt">$</span> uptime<br>
+                                <span class="dim">up 14 days, 3:22</span><br>
+                                <span class="prompt">$</span> <span class="cursor-blink">_</span>
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: SSH & Tailscale -->
+    <section class="feature-detail">
+        <div class="container">
+            <div class="feature-detail-grid">
+                <div class="feature-detail-content">
+                    <div class="feature-detail-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <path d="M9 12l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <h2>SSH &amp; Tailscale</h2>
+                    <p class="feature-detail-desc">Connect with standard SSH or leverage Tailscale for zero-config, password-free authentication across your private network.</p>
+                    <ul class="feature-list">
+                        <li>Password, SSH key file, or Tailscale authentication</li>
+                        <li>Import SSH keys via the iOS Files app</li>
+                        <li>Credentials stored securely in iOS Keychain</li>
+                        <li>Tailscale SSH requires no passwords or key management</li>
+                        <li>Auto-reconnect detects connection loss and restores sessions</li>
+                    </ul>
+                </div>
+                <div class="feature-detail-visual">
+                    <div class="phone-frame phone-frame-sm">
+                        <div class="phone-notch"></div>
+                        <img src="images/edit-connection.png" alt="Connection setup with SSH and Tailscale options" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Voice Input -->
+    <section class="feature-detail alt">
+        <div class="container">
+            <div class="feature-detail-grid reverse">
+                <div class="feature-detail-content">
+                    <div class="feature-detail-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                            <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                            <path d="M12 19v4"/><path d="M8 23h8"/>
+                        </svg>
+                    </div>
+                    <h2>Voice Input</h2>
+                    <p class="feature-detail-desc">Type terminal commands with your voice. Perfect for quick responses when you can't use the keyboard.</p>
+                    <ul class="feature-list">
+                        <li>Apple Speech Recognition for cloud-powered accuracy</li>
+                        <li>WhisperKit for fully on-device, offline transcription</li>
+                        <li>Speak naturally and send commands hands-free</li>
+                        <li>Great for granting permissions ("y, enter") while walking</li>
+                    </ul>
+                </div>
+                <div class="feature-detail-visual">
+                    <div class="phone-frame phone-frame-sm">
+                        <div class="phone-notch"></div>
+                        <img src="images/settings.png" alt="Voice input settings with engine selection" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature: Keyboard & iPad -->
+    <section class="feature-detail">
+        <div class="container">
+            <div class="feature-detail-grid">
+                <div class="feature-detail-content">
+                    <div class="feature-detail-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2"/>
+                            <path d="M5 10h2"/><path d="M9 10h2"/><path d="M13 10h2"/><path d="M17 10h2"/>
+                            <path d="M5 14h2"/><path d="M9 14h2"/><path d="M13 14h2"/><path d="M17 14h2"/>
+                            <path d="M7 18h10"/>
+                        </svg>
+                    </div>
+                    <h2>Smart Keyboard &amp; iPad</h2>
+                    <p class="feature-detail-desc">A touch-optimized toolbar that puts every terminal key within reach, plus iPad layouts that make the most of larger screens.</p>
+                    <ul class="feature-list">
+                        <li>Persistent toolbar: Ctrl, Alt, Esc, Tab, arrows, Page Up/Down</li>
+                        <li>Common symbols always visible: | / \ ~ - _</li>
+                        <li>iPad Split View and Stage Manager support</li>
+                        <li>Adaptive layouts with sidebar navigation on iPad</li>
+                        <li>Larger terminal views on bigger screens</li>
+                    </ul>
+                </div>
+                <div class="feature-detail-visual">
+                    <div class="phone-frame phone-frame-sm">
+                        <div class="phone-notch"></div>
+                        <img src="images/connections.png" alt="Connections list" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to try it?</h2>
+                <p>ShellCast is free, open source, and available on TestFlight.</p>
+                <div class="hero-actions">
+                    <a href="index.html#download" class="btn btn-primary btn-lg">Download on TestFlight</a>
+                    <a href="setup.html" class="btn btn-secondary btn-lg">Setup Guide</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="logo"><span class="logo-icon">></span> ShellCast</span>
+                <p>Mobile terminal for remote sessions.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h5>Product</h5>
+                    <a href="features.html">Features</a>
+                    <a href="themes.html">Themes</a>
+                    <a href="setup.html">Setup</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Resources</h5>
+                    <a href="https://github.com/user/shellcast">GitHub</a>
+                    <a href="https://github.com/user/shellcast/issues">Report Issue</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>Built with SwiftUI, SwiftTerm, and Mosh.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

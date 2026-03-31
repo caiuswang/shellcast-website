@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Themes - ShellCast</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><span class="logo-icon">></span> ShellCast</a>
+            <div class="nav-links">
+                <a href="features.html">Features</a>
+                <a href="themes.html" class="active">Themes</a>
+                <a href="setup.html">Setup</a>
+                <a href="index.html#download" class="btn btn-nav">Download</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-hero">
+        <div class="hero-bg-grid"></div>
+        <div class="container">
+            <div class="page-hero-content">
+                <div class="badge">Customization</div>
+                <h1>Dual <span class="gradient-text">theme system</span></h1>
+                <p class="hero-subtitle">Customize ShellCast's look with separate app and terminal themes. Mix and match to create your perfect setup.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Themes Section -->
+    <section class="feature-detail">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 48px;">
+                <h2>App Themes</h2>
+                <p>Control the overall look and feel of the ShellCast interface. App themes change the navigation, cards, buttons, and accent colors throughout the app.</p>
+            </div>
+            <div class="theme-grid">
+                <div class="theme-card">
+                    <div class="theme-preview" style="background: linear-gradient(135deg, #1a1a2e, #2a2a3e);">
+                        <div class="theme-preview-bar" style="background: #6b7280;">
+                            <span class="theme-preview-dot" style="background: #9ca3af;"></span>
+                            <span class="theme-preview-dot" style="background: #6b7280;"></span>
+                            <span class="theme-preview-dot" style="background: #4b5563;"></span>
+                        </div>
+                        <div class="theme-preview-content">
+                            <div class="theme-preview-line" style="background: #9ca3af; width: 60%;"></div>
+                            <div class="theme-preview-line" style="background: #6b7280; width: 80%;"></div>
+                            <div class="theme-preview-line" style="background: #4b5563; width: 45%;"></div>
+                        </div>
+                    </div>
+                    <h4>Graphite</h4>
+                    <p>Neutral, professional tones with gray accents. Easy on the eyes for extended sessions.</p>
+                </div>
+                <div class="theme-card">
+                    <div class="theme-preview" style="background: linear-gradient(135deg, #0a1f1a, #1a2f2a);">
+                        <div class="theme-preview-bar" style="background: #065f46;">
+                            <span class="theme-preview-dot" style="background: #34d399;"></span>
+                            <span class="theme-preview-dot" style="background: #10b981;"></span>
+                            <span class="theme-preview-dot" style="background: #059669;"></span>
+                        </div>
+                        <div class="theme-preview-content">
+                            <div class="theme-preview-line" style="background: #34d399; width: 60%;"></div>
+                            <div class="theme-preview-line" style="background: #10b981; width: 80%;"></div>
+                            <div class="theme-preview-line" style="background: #059669; width: 45%;"></div>
+                        </div>
+                    </div>
+                    <h4>Emerald</h4>
+                    <p>Rich green accents inspired by classic terminal aesthetics. A hacker-friendly vibe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terminal Themes Section -->
+    <section class="feature-detail alt">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 48px;">
+                <h2>Terminal Themes</h2>
+                <p>Set your terminal colors independently from the app theme. These control syntax highlighting, prompt colors, and the terminal background.</p>
+            </div>
+            <div class="theme-grid theme-grid-4">
+                <div class="theme-card">
+                    <div class="theme-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                        </div>
+                        <div class="terminal-body" style="background: #1e1e1e; font-size: 0.7rem; padding: 10px 12px;">
+                            <code>
+                                <span style="color: #dcdcaa;">echo</span> <span style="color: #ce9178;">"hello"</span><br>
+                                <span style="color: #569cd6;">if</span> <span style="color: #dcdcdc;">[</span> <span style="color: #9cdcfe;">$?</span> <span style="color: #dcdcdc;">];</span> <span style="color: #569cd6;">then</span><br>
+                                <span style="color: #4ec9b0;">&nbsp; exit</span> <span style="color: #b5cea8;">0</span>
+                            </code>
+                        </div>
+                    </div>
+                    <h4>Default</h4>
+                    <p>Clean dark background with balanced colors.</p>
+                </div>
+                <div class="theme-card">
+                    <div class="theme-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                        </div>
+                        <div class="terminal-body" style="background: #002b36; font-size: 0.7rem; padding: 10px 12px;">
+                            <code>
+                                <span style="color: #b58900;">echo</span> <span style="color: #2aa198;">"hello"</span><br>
+                                <span style="color: #859900;">if</span> <span style="color: #93a1a1;">[</span> <span style="color: #268bd2;">$?</span> <span style="color: #93a1a1;">];</span> <span style="color: #859900;">then</span><br>
+                                <span style="color: #cb4b16;">&nbsp; exit</span> <span style="color: #d33682;">0</span>
+                            </code>
+                        </div>
+                    </div>
+                    <h4>Solarized Dark</h4>
+                    <p>Ethan Schoonover's precision-designed palette.</p>
+                </div>
+                <div class="theme-card">
+                    <div class="theme-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                        </div>
+                        <div class="terminal-body" style="background: #272822; font-size: 0.7rem; padding: 10px 12px;">
+                            <code>
+                                <span style="color: #a6e22e;">echo</span> <span style="color: #e6db74;">"hello"</span><br>
+                                <span style="color: #f92672;">if</span> <span style="color: #f8f8f2;">[</span> <span style="color: #fd971f;">$?</span> <span style="color: #f8f8f2;">];</span> <span style="color: #f92672;">then</span><br>
+                                <span style="color: #66d9ef;">&nbsp; exit</span> <span style="color: #ae81ff;">0</span>
+                            </code>
+                        </div>
+                    </div>
+                    <h4>Monokai</h4>
+                    <p>Vibrant and high-contrast. A developer classic.</p>
+                </div>
+                <div class="theme-card">
+                    <div class="theme-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                        </div>
+                        <div class="terminal-body" style="background: #282a36; font-size: 0.7rem; padding: 10px 12px;">
+                            <code>
+                                <span style="color: #50fa7b;">echo</span> <span style="color: #f1fa8c;">"hello"</span><br>
+                                <span style="color: #ff79c6;">if</span> <span style="color: #f8f8f2;">[</span> <span style="color: #8be9fd;">$?</span> <span style="color: #f8f8f2;">];</span> <span style="color: #ff79c6;">then</span><br>
+                                <span style="color: #bd93f9;">&nbsp; exit</span> <span style="color: #bd93f9;">0</span>
+                            </code>
+                        </div>
+                    </div>
+                    <h4>Dracula</h4>
+                    <p>Dark theme with pastel accents. Easy on the eyes.</p>
+                </div>
+                <div class="theme-card">
+                    <div class="theme-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                        </div>
+                        <div class="terminal-body" style="background: #2e3440; font-size: 0.7rem; padding: 10px 12px;">
+                            <code>
+                                <span style="color: #a3be8c;">echo</span> <span style="color: #ebcb8b;">"hello"</span><br>
+                                <span style="color: #81a1c1;">if</span> <span style="color: #d8dee9;">[</span> <span style="color: #88c0d0;">$?</span> <span style="color: #d8dee9;">];</span> <span style="color: #81a1c1;">then</span><br>
+                                <span style="color: #8fbcbb;">&nbsp; exit</span> <span style="color: #b48ead;">0</span>
+                            </code>
+                        </div>
+                    </div>
+                    <h4>Nord</h4>
+                    <p>Arctic-inspired, muted tones for calm focus.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Customization -->
+    <section class="feature-detail">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 48px;">
+                <h2>More Customization</h2>
+                <p>Fine-tune every detail of your terminal experience.</p>
+            </div>
+            <div class="features-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7V4h16v3"/><path d="M9 20h6"/><path d="M12 4v16"/></svg>
+                    </div>
+                    <h3>Fonts</h3>
+                    <p>Choose from JetBrains Mono, SF Mono, Menlo, or system font. Adjust size from 8pt to 32pt.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="10" width="3" height="8" rx="1"/><path d="M7.5 10V6"/></svg>
+                    </div>
+                    <h3>Cursor</h3>
+                    <p>Block, underline, or bar cursor styles. Toggle cursor blink on or off.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18"/><path d="M3 6h18"/><path d="M3 18h18"/></svg>
+                    </div>
+                    <h3>Scrollback</h3>
+                    <p>Set buffer size from 1K to 50K lines. Scroll back through long command output.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshot -->
+    <section class="screenshots" style="padding: 80px 0;">
+        <div class="container" style="text-align: center;">
+            <div class="phone-frame" style="margin: 0 auto;">
+                <div class="phone-notch"></div>
+                <img src="images/settings.png" alt="Settings page showing dual theme system" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Make it yours</h2>
+                <p>Download ShellCast and customize your terminal experience.</p>
+                <div class="hero-actions">
+                    <a href="index.html#download" class="btn btn-primary btn-lg">Download on TestFlight</a>
+                    <a href="features.html" class="btn btn-secondary btn-lg">See All Features</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="logo"><span class="logo-icon">></span> ShellCast</span>
+                <p>Mobile terminal for remote sessions.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h5>Product</h5>
+                    <a href="features.html">Features</a>
+                    <a href="themes.html">Themes</a>
+                    <a href="setup.html">Setup</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Resources</h5>
+                    <a href="https://github.com/user/shellcast">GitHub</a>
+                    <a href="https://github.com/user/shellcast/issues">Report Issue</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>Built with SwiftUI, SwiftTerm, and Mosh.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
