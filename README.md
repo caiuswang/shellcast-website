@@ -38,6 +38,12 @@ xcodebuild -project ShellCast.xcodeproj \
   test
 ```
 
+## Sync
+
+Last synced with ShellCast app at commit [`4d09781`](https://github.com/user/shellcast/commit/4d09781) (`feat(settings): split app and terminal themes`).
+
+When updating the website, check ShellCast commits after this point for new features or UI changes that need to be reflected here.
+
 ## License
 
 MIT
