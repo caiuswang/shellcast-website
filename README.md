@@ -40,7 +40,7 @@ xcodebuild -project ShellCast.xcodeproj \
 
 ## Sync
 
-Last synced with ShellCast app at commit [`4d09781`](https://github.com/user/shellcast/commit/4d09781) (`feat(settings): split app and terminal themes`).
+Last synced with ShellCast app at commit [`d58ad66`](https://github.com/user/shellcast/commit/d58ad66) (`docs: add Phase 6 (Claude Code support) to plan.md`).
 
 When updating the website, check ShellCast commits after this point for new features or UI changes that need to be reflected here.
 
