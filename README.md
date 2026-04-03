@@ -1,6 +1,6 @@
 # ShellCast Website
 
-Marketing website for [ShellCast](https://github.com/user/shellcast) — a mobile terminal app for managing remote SSH/Mosh sessions from your iPhone or iPad.
+Marketing website for [ShellCast](https://github.com/caiuswang/shellcast) — a mobile terminal app for managing remote SSH/Mosh sessions from your iPhone or iPad.
 
 ## Pages
 
@@ -40,7 +40,7 @@ xcodebuild -project ShellCast.xcodeproj \
 
 ## Sync
 
-Last synced with ShellCast app at commit [`d58ad66`](https://github.com/user/shellcast/commit/d58ad66) (`docs: add Phase 6 (Claude Code support) to plan.md`).
+Last synced with ShellCast app at commit [`3be2467`](https://github.com/caiuswang/shellcast/commit/3be2467) (`refactor: unify AI agent tab switching with fixed-width tabs`).
 
 When updating the website, check ShellCast commits after this point for new features or UI changes that need to be reflected here.
 
