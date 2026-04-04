@@ -242,6 +242,50 @@
         </div>
     </section>
 
+    <!-- Feature: Image Paste -->
+    <section class="feature-detail">
+        <div class="container">
+            <div class="feature-detail-grid">
+                <div class="feature-detail-content">
+                    <div class="feature-detail-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <path d="M21 15l-5-5L5 21"/>
+                        </svg>
+                    </div>
+                    <h2>Image Paste</h2>
+                    <p class="feature-detail-desc">Paste images from your iOS clipboard directly into Claude Code sessions. ShellCast encodes the image and sends it as a native <code>[image1]</code> input -- no workarounds needed.</p>
+                    <ul class="feature-list">
+                        <li>Paste images from iOS clipboard into active terminal sessions</li>
+                        <li>Native Claude Code <code>[image1]</code> support for multimodal input</li>
+                        <li>Configurable quality: Low, Medium, or High for data saving</li>
+                        <li>Requires macOS remote with an active GUI session (user logged in)</li>
+                    </ul>
+                </div>
+                <div class="feature-detail-visual">
+                    <div class="use-case-terminal" style="max-width: 340px;">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span style="margin-left:auto; font-size:0.7rem; color: var(--accent-light); font-family: var(--font-mono);">CLAUDE</span>
+                        </div>
+                        <div class="terminal-body">
+                            <code>
+                                <span class="prompt">$</span> claude<br>
+                                <span class="green">Pasted image from clipboard</span><br>
+                                <span class="dim">[image1] attached (Medium quality)</span><br>
+                                <span class="prompt">></span> What's in this screenshot?<br>
+                                <span class="cursor-blink">_</span>
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- All Screenshots -->
     <section id="screenshots" class="screenshots">
         <div class="container">

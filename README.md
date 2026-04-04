@@ -40,7 +40,7 @@ xcodebuild -project ShellCast.xcodeproj \
 
 ## Sync
 
-Last synced with ShellCast app at commit [`3be2467`](https://github.com/caiuswang/shellcast/commit/3be2467) (`refactor: unify AI agent tab switching with fixed-width tabs`).
+Last synced with ShellCast app at commit [`7a8f2ee`](https://github.com/caiuswang/shellcast/commit/7a8f2ee) (`docs: add macOS requirements for image paste`).
 
 When updating the website, check ShellCast commits after this point for new features or UI changes that need to be reflected here.
 
